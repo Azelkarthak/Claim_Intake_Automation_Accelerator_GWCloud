@@ -1,0 +1,19 @@
+{
+  "data": {
+    "attributes": {
+      "lossDate": "",
+      "lossLocation": {
+        "addressLine1": "",
+        "city": "",
+        "postalCode": "",
+        "state": {
+          "code": ""
+        }
+      },
+      "policyNumber": "",
+      "reporter": {
+        "id": ""   
+      }
+    }
+  }
+}
