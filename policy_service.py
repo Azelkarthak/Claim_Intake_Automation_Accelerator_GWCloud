@@ -45,7 +45,7 @@ def getPolicyDetails(policy_number):
     
 
     # Fetch full policy details
-    detail_url = f"https://mock-2b62ffa0aae5486eb41a3318bf71a677.mock.insomnia.run/pc/rest/policy/v1/policies/{policy_id}"
+    detail_url = f"https://mock-ea92e9c1015345a184f6b55cbbd6074e.mock.insomnia.run/pc/rest/policy/v1/policies/{policy_id}"
 
     try:
         detail_response = requests.get(detail_url)
@@ -68,4 +68,5 @@ def getPolicyDetails(policy_number):
         .get("displayName", None)
     )
     print(f"[DEBUG] Extracted Policy ID: {policy_id}, Primary Insured ID: {primary_insured_id}")
+    print(f"[DEBUG] Extracted Primary Insured Name: {primary_insured_name}")
     return policy_details, primary_insured_id, primary_insured_name
